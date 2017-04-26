@@ -1,4 +1,3 @@
-# User manual
 This brief user manual describes how you can install VisuFlow and gives a short introduction into the different functions and how to use them.
 
 **Embed or mention video here?**
