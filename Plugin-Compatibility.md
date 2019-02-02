@@ -1,1 +1,1 @@
-So far the VisuFlow plugin is compatible with Java 8. For Java 9 work is still in progress.
+So far the VisuFlow plugin is compatible with Java 8. For Java 9 work is in progress.
